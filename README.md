@@ -76,7 +76,7 @@ Last.fm で再生中の楽曲を自動検出し、Discord のプロフィール�
 `src-tauri/.env` ファイルを作成し、以下を記入する：
 
 ```env
-LASTFM_API_KEY=3c209aa3012b54652e6cbe6be58e1075
+LASTFM_API_KEY=6e1e5aa0189e64e658342a3919651b0f
 DISCORD_APP_ID=your_application_id_here
 ```
 
